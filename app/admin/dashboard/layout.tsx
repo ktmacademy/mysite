@@ -20,6 +20,8 @@ import {
   LayoutGrid,
   ListVideo,
   DoorOpen,
+  Sparkles,
+  NotebookPen,
   LogOut,
   Menu,
   LucideIcon,
@@ -70,6 +72,8 @@ const NAV: NavGroup[] = [
       { href: "/admin/dashboard/notifications", label: "Notifications", icon: Bell },
       { href: "/admin/dashboard/loksewa", label: "Loksewa URLs", icon: Briefcase },
       { href: "/admin/dashboard/onboarding", label: "Onboarding", icon: DoorOpen },
+      { href: "/admin/dashboard/ai-models", label: "AI Models", icon: Sparkles },
+      { href: "/admin/dashboard/student-notes", label: "Student Notes", icon: NotebookPen },
     ],
   },
   // Messages the academy sends out.
